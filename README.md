@@ -1,12 +1,11 @@
-# Lumière Beauty Catalogue
+# Hamro Sringar — हाम्रो श्रृङ्गार
 
-Premium cosmetic catalogue built with React. Browse makeup, skincare, haircare and fragrance, search and filter by category, view product details, and enquire instantly on WhatsApp.
+Beauty catalogue for makeup, skincare, haircare and fragrance in Nepal.
 
 Live: https://cosmetic-catalogue.vercel.app
 
-## Run locally
-`npm install && npm start`
-## Build
-`npm run build`
+Features: bestsellers, new arrivals, category shop, search, price sorting,
+product quick view, one-tap WhatsApp enquiry, beauty tips, FAQ and offers signup.
+Scan the QR code on the Hamro Sringar business card to open the catalogue.
 
-Designed and developed by Suraj Poudel — https://surajpoudel.com.np
+Designed & developed by [Suraj Poudel](https://surajpoudel.com.np).
